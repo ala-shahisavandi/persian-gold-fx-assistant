@@ -1,0 +1,9 @@
+chunker,query,top_chunk_id,top_score,top_has_needle,section_path
+fixed_size_overlap,عیار طلا چیست,doc-gold-basics::fixed::0,0.6667,True,body
+fixed_size_overlap,اجرت ساخت چیست,doc-gold-basics::fixed::1,0.6667,True,body
+fixed_size_overlap,نرخ ارز چه نسبتی است,doc-gold-basics::fixed::1,0.6,True,body
+fixed_size_overlap,تازگی قیمت,doc-gold-basics::fixed::2,1.0,True,body
+structure_aware,عیار طلا چیست,doc-gold-basics::struct::1,0.6667,True,h2:عیار طلا
+structure_aware,اجرت ساخت چیست,doc-gold-basics::struct::2,0.6667,True,h2:اجرت ساخت
+structure_aware,نرخ ارز چه نسبتی است,doc-fx-notes::struct::1,0.6,True,h2:تعریف نرخ ارز
+structure_aware,تازگی قیمت,doc-gold-basics::struct::3,1.0,True,h2:نرخ ارز و قیمت طلا

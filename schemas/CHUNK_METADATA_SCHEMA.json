@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://persian-gold-fx-assistant.local/schemas/chunk-metadata.json",
+  "title": "Phase2Chunk",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "chunk_id",
+    "document_id",
+    "source_id",
+    "source_uri",
+    "source_title",
+    "source_type",
+    "publisher",
+    "permission_status",
+    "language",
+    "retrieved_at",
+    "document_hash",
+    "section_path",
+    "chunk_index",
+    "chunker_name",
+    "chunker_version",
+    "chunk_size_chars",
+    "overlap_chars",
+    "text",
+    "synthetic",
+    "is_live"
+  ],
+  "properties": {
+    "chunk_id": { "type": "string", "minLength": 1 },
+    "document_id": { "type": "string", "minLength": 1 },
+    "source_id": { "type": "string", "minLength": 1 },
+    "source_uri": { "type": "string", "minLength": 1 },
+    "source_title": { "type": "string" },
+    "source_type": {
+      "type": "string",
+      "enum": ["markdown", "html", "pdf", "image_ocr", "jsonl_fixture", "text"]
+    },
+    "publisher": { "type": ["string", "null"] },
+    "permission_status": {
+      "type": "string",
+      "enum": ["approved", "pending", "synthetic_demo", "fixture_substitution"]
+    },
+    "language": { "type": "string", "enum": ["fa", "en", "mixed"] },
+    "retrieved_at": { "type": "string", "format": "date-time" },
+    "published_at": { "type": ["string", "null"] },
+    "document_hash": { "type": "string", "minLength": 8 },
+    "section_path": { "type": "string" },
+    "chunk_index": { "type": "integer", "minimum": 0 },
+    "chunker_name": { "type": "string" },
+    "chunker_version": { "type": "string" },
+    "chunk_size_chars": { "type": "integer", "minimum": 0 },
+    "overlap_chars": { "type": "integer", "minimum": 0 },
+    "char_start": { "type": ["integer", "null"] },
+    "char_end": { "type": ["integer", "null"] },
+    "page_number": { "type": ["integer", "null"] },
+    "content_kind": {
+      "type": ["string", "null"],
+      "enum": ["prose", "table", "list", "heading", "mixed", null]
+    },
+    "table_id": { "type": ["string", "null"] },
+    "table_caption": { "type": ["string", "null"] },
+    "table_headers": {
+      "type": ["array", "null"],
+      "items": { "type": "string" }
+    },
+    "ocr_method": { "type": ["string", "null"] },
+    "ocr_quality": { "type": ["string", "null"], "enum": ["high", "medium", "low", null] },
+    "text": { "type": "string", "minLength": 1 },
+    "synthetic": { "type": "boolean" },
+    "is_live": { "type": "boolean" }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "fixed": {
+    "count": 10,
+    "min": 72,
+    "max": 279,
+    "mean": 240.3,
+    "total_chars": 2403
+  },
+  "structure": {
+    "count": 12,
+    "min": 30,
+    "max": 280,
+    "mean": 151.4,
+    "total_chars": 1817
+  },
+  "documents": 3,
+  "validation_errors": 0,
+  "retrieved_at": "2026-12-29T18:54:00Z"
+}
