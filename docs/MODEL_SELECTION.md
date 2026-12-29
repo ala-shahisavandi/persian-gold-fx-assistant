@@ -50,7 +50,9 @@ Detailed rows live in `reports/model-benchmark-evidence.csv`. Update that file w
 
 | Candidate | Why considered | Status |
 |-----------|----------------|--------|
-| Jev (project-required) | Classifier for system path, not domain answerer | Pending Phase 1 comparison vs LLM router and rule baseline |
+| Jev (project-required) | Classifier for system path, not domain answerer | Pending confirmed package/version; `pred_jev` harness ready |
+| Rule baseline | Transparent ordered patterns | **Measured** Phase 1 seed: accuracy 1.0, macro-F1 1.0 (n=12) |
+| LLM router | Prompted JSON enum classifier | Fixture mode 1.0 on seed; optional live API via env |
 
 ## Decision process
 

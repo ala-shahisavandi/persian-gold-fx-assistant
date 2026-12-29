@@ -1,0 +1,4 @@
+method,n_cases,correct,accuracy,macro_f1,divar_to_quote_errors,ambiguity_errors,latency_notes,cost_notes,date_utc,status
+rules,12,12,1.0,1.0,0,0,local,free,2026-12-29,complete
+llm,12,12,1.0,1.0,0,0,llm_fixture,fixture or API,2026-12-29,complete
+jev,12,,,,,,pending package,,2026-12-29,pending

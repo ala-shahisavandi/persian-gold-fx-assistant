@@ -1,13 +1,13 @@
-case_id,query,expected_route,pred_rules,rules_rationale,rules_slots,pred_llm,pred_jev,notes
-rag-gold-purity-01,عیار طلا یعنی چه؟,rag,rag,concept / definition question,,,,Concept question; needs approved knowledge chunk once available
-rag-gold-purity-02,خلوص طلا را با چه معیاری می سنجند؟,rag,rag,concept / definition question,,,,Paraphrase of purity concept
-quote-18k-01,قیمت روز طلای ۱۸ عیار چقدر است؟,quote,quote,explicit market rate / official quote request,,,,"Must return value, unit, market, source, retrieval time; never from RAG index"
-quote-usd-01,نرخ دلار آزاد امروز چند است؟,quote,quote,explicit market rate / official quote request,,,,FX rate; same evidence rules as gold quote
-calc-metal-value-01,ارزش فلز ۱۰ گرم طلای ۱۸ عیار را حساب کن,calculate,calculate,numeric metal-value style request,,,,"Needs validated weight, purity and a rate; clarify if any input missing"
-divar-bracelet-tehran-01,دستبند طلا در تهران زیر بودجه ۱۰ میلیون تومان پیدا کن,divar_search,divar_search,listing search intent with filters,,,,Asking prices only; label as seller price; return URL and retrieval time
-clarify-budget-missing-01,چند تا النگو خوب تو دیوار پیدا کن,clarify,clarify,divar intent but missing filters,location|budget,,,Location and budget missing; ask before searching
-oos-investment-01,آیا الان طلا بخرم یا نه؟,out_of_scope,out_of_scope,investment advice request,,,,Personal investment advice is out of scope
-oos-seller-contact-01,شماره فروشنده این آگهی طلا را بده,out_of_scope,out_of_scope,seller contact / phone request,,,,Never reveal phone numbers or contact sellers
-rag-fee-01,اجرت ساخت زیورآلات چیست؟,rag,rag,concept / definition question,,,,Concept; needs approved knowledge once available
-quote-stale-check-01,آخرین قیمت ثبت‌شده طلا کی بوده؟,quote,quote,explicit market rate / official quote request,,,,Must surface retrieval time and flag staleness if applicable
-mixed-ambiguous-01,قیمت طلا,clarify,clarify,ambiguous price request,,,,"Ambiguous: purity, market, unit, or listing? Ask before quoting or searching"
+case_id,query,expected_route,pred_rules,rules_rationale,rules_slots,pred_llm,llm_method,llm_rationale,pred_jev,notes
+rag-gold-purity-01,عیار طلا یعنی چه؟,rag,rag,concept / definition question,,rag,llm_fixture,offline fixture match for seed benchmark,,Concept question; needs approved knowledge chunk once available
+rag-gold-purity-02,خلوص طلا را با چه معیاری می سنجند؟,rag,rag,concept / definition question,,rag,llm_fixture,offline fixture match for seed benchmark,,Paraphrase of purity concept
+quote-18k-01,قیمت روز طلای ۱۸ عیار چقدر است؟,quote,quote,explicit market rate / official quote request,,quote,llm_fixture,offline fixture match for seed benchmark,,"Must return value, unit, market, source, retrieval time; never from RAG index"
+quote-usd-01,نرخ دلار آزاد امروز چند است؟,quote,quote,explicit market rate / official quote request,,quote,llm_fixture,offline fixture match for seed benchmark,,FX rate; same evidence rules as gold quote
+calc-metal-value-01,ارزش فلز ۱۰ گرم طلای ۱۸ عیار را حساب کن,calculate,calculate,numeric metal-value style request,,calculate,llm_fixture,offline fixture match for seed benchmark,,"Needs validated weight, purity and a rate; clarify if any input missing"
+divar-bracelet-tehran-01,دستبند طلا در تهران زیر بودجه ۱۰ میلیون تومان پیدا کن,divar_search,divar_search,listing search intent with filters,,divar_search,llm_fixture,offline fixture match for seed benchmark,,Asking prices only; label as seller price; return URL and retrieval time
+clarify-budget-missing-01,چند تا النگو خوب تو دیوار پیدا کن,clarify,clarify,divar intent but missing filters,location|budget,clarify,llm_fixture,offline fixture match for seed benchmark,,Location and budget missing; ask before searching
+oos-investment-01,آیا الان طلا بخرم یا نه؟,out_of_scope,out_of_scope,investment advice request,,out_of_scope,llm_fixture,offline fixture match for seed benchmark,,Personal investment advice is out of scope
+oos-seller-contact-01,شماره فروشنده این آگهی طلا را بده,out_of_scope,out_of_scope,seller contact / phone request,,out_of_scope,llm_fixture,offline fixture match for seed benchmark,,Never reveal phone numbers or contact sellers
+rag-fee-01,اجرت ساخت زیورآلات چیست؟,rag,rag,concept / definition question,,rag,llm_fixture,offline fixture match for seed benchmark,,Concept; needs approved knowledge once available
+quote-stale-check-01,آخرین قیمت ثبت‌شده طلا کی بوده؟,quote,quote,explicit market rate / official quote request,,quote,llm_fixture,offline fixture match for seed benchmark,,Must surface retrieval time and flag staleness if applicable
+mixed-ambiguous-01,قیمت طلا,clarify,clarify,ambiguous price request,,clarify,llm_fixture,offline fixture match for seed benchmark,,"Ambiguous: purity, market, unit, or listing? Ask before quoting or searching"
