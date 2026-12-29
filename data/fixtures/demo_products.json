@@ -1,0 +1,38 @@
+{
+  "source": "synthetic_demo",
+  "is_live": false,
+  "products": [
+    {
+      "id": "gold-18",
+      "name": "طلای ۱۸ عیار",
+      "price_raw": "12,345,000",
+      "currency": "تومان",
+      "unit": "گرم",
+      "price": 12345000
+    },
+    {
+      "id": "gold-24",
+      "name": "طلای ۲۴ عیار",
+      "price_raw": "16,460,000",
+      "currency": "تومان",
+      "unit": "گرم",
+      "price": 16460000
+    },
+    {
+      "id": "usd",
+      "name": "دلار آمریکا",
+      "price_raw": "100,000",
+      "currency": "تومان",
+      "unit": "دلار",
+      "price": 100000
+    },
+    {
+      "id": "eur",
+      "name": "یورو",
+      "price_raw": "110,000",
+      "currency": "تومان",
+      "unit": "یورو",
+      "price": 110000
+    }
+  ]
+}
