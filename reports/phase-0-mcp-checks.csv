@@ -1,0 +1,3 @@
+checked_at_utc,service,endpoint,operation,status,required_permissions,available_tools_json,notes
+2026-12-29T16:33:29+00:00,Divar,https://divar-mcp.mmdju2.workers.dev/mcp,initialize + tools/list,DISCOVERED,Public read-only per README,"[""divar_suggest"", ""search_ads"", ""ad_details"", ""get_ads_batch"", ""compare_ads"", ""find_best_value"", ""market_price""]",First page only; no listing search performed
+2026-12-29T16:33:29+00:00,Gmail,,configuration review,NOT_CHECKED,Draft creation only; scopes unverified,,No approved endpoint supplied; no request made
