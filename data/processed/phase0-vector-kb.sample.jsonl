@@ -1,0 +1,4 @@
+{"source_id": "synthetic_demo", "chunk_id": "gold", "text": "عیار طلا نشان دهنده میزان خلوص آن است.", "synthetic": true, "is_live": false}
+{"source_id": "synthetic_demo", "chunk_id": "fx", "text": "نرخ ارز نسبت ارزش دو واحد پول را بیان می کند.", "synthetic": true, "is_live": false}
+{"source_id": "synthetic_demo", "chunk_id": "fee", "text": "اجرت ساخت هزینه کار سازنده زیورآلات است.", "synthetic": true, "is_live": false}
+{"source_id": "synthetic_demo", "chunk_id": "time", "text": "زمان ثبت قیمت برای بررسی تازگی داده اهمیت دارد.", "synthetic": true, "is_live": false}

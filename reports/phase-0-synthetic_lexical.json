@@ -1,0 +1,132 @@
+{
+  "synthetic": true,
+  "collection": "synthetic_lexical",
+  "distance": "Cosine",
+  "size": 34,
+  "model": "binary-word-presence-v1",
+  "vocabulary": [
+    "آن",
+    "اجرت",
+    "ارز",
+    "ارزش",
+    "است",
+    "اهمیت",
+    "برای",
+    "بررسی",
+    "بیان",
+    "تازگی",
+    "ثبت",
+    "خلوص",
+    "داده",
+    "دارد",
+    "دهنده",
+    "دو",
+    "را",
+    "زمان",
+    "زیورآلات",
+    "ساخت",
+    "سازنده",
+    "طلا",
+    "عیار",
+    "قیمت",
+    "می",
+    "میزان",
+    "نرخ",
+    "نسبت",
+    "نشان",
+    "هزینه",
+    "واحد",
+    "پول",
+    "کار",
+    "کند"
+  ],
+  "documents": {
+    "gold": "عیار طلا نشان دهنده میزان خلوص آن است.",
+    "fx": "نرخ ارز نسبت ارزش دو واحد پول را بیان می کند.",
+    "fee": "اجرت ساخت هزینه کار سازنده زیورآلات است.",
+    "time": "زمان ثبت قیمت برای بررسی تازگی داده اهمیت دارد."
+  },
+  "results": [
+    {
+      "query": "خلوص طلا را با چه معیاری می سنجند؟",
+      "expected": "gold",
+      "hits": [
+        {
+          "source_id": "synthetic_demo",
+          "chunk_id": "gold",
+          "text": "عیار طلا نشان دهنده میزان خلوص آن است.",
+          "is_live": false,
+          "score": 0.3535534143447876
+        },
+        {
+          "source_id": "synthetic_demo",
+          "chunk_id": "fx",
+          "text": "نرخ ارز نسبت ارزش دو واحد پول را بیان می کند.",
+          "is_live": false,
+          "score": 0.30151134729385376
+        }
+      ]
+    },
+    {
+      "query": "نرخ ارز چه نسبتی را نشان می دهد؟",
+      "expected": "fx",
+      "hits": [
+        {
+          "source_id": "synthetic_demo",
+          "chunk_id": "fx",
+          "text": "نرخ ارز نسبت ارزش دو واحد پول را بیان می کند.",
+          "is_live": false,
+          "score": 0.5393598948292834
+        },
+        {
+          "source_id": "synthetic_demo",
+          "chunk_id": "gold",
+          "text": "عیار طلا نشان دهنده میزان خلوص آن است.",
+          "is_live": false,
+          "score": 0.1581138803024151
+        }
+      ]
+    },
+    {
+      "query": "هزینه ساخت زیورآلات چیست؟",
+      "expected": "fee",
+      "hits": [
+        {
+          "source_id": "synthetic_demo",
+          "chunk_id": "fee",
+          "text": "اجرت ساخت هزینه کار سازنده زیورآلات است.",
+          "is_live": false,
+          "score": 0.6546537115901295
+        },
+        {
+          "source_id": "synthetic_demo",
+          "chunk_id": "gold",
+          "text": "عیار طلا نشان دهنده میزان خلوص آن است.",
+          "is_live": false,
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "query": "برای بررسی تازگی قیمت چه زمانی مهم است؟",
+      "expected": "time",
+      "hits": [
+        {
+          "source_id": "synthetic_demo",
+          "chunk_id": "time",
+          "text": "زمان ثبت قیمت برای بررسی تازگی داده اهمیت دارد.",
+          "is_live": false,
+          "score": 0.5962848117706155
+        },
+        {
+          "source_id": "synthetic_demo",
+          "chunk_id": "fee",
+          "text": "اجرت ساخت هزینه کار سازنده زیورآلات است.",
+          "is_live": false,
+          "score": 0.16903086150142962
+        }
+      ]
+    }
+  ],
+  "top1_correct": 4
+}

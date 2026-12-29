@@ -1,0 +1,98 @@
+{
+  "synthetic": true,
+  "collection": "synthetic_e5",
+  "distance": "Cosine",
+  "size": 384,
+  "model": "Xenova/multilingual-e5-small",
+  "revision": "761b726dd34fb83930e26aab4e9ac3899aa1fa78",
+  "file": "onnx/model_quantized.onnx",
+  "documents": {
+    "gold": "عیار طلا نشان دهنده میزان خلوص آن است.",
+    "fx": "نرخ ارز نسبت ارزش دو واحد پول را بیان می کند.",
+    "fee": "اجرت ساخت هزینه کار سازنده زیورآلات است.",
+    "time": "زمان ثبت قیمت برای بررسی تازگی داده اهمیت دارد."
+  },
+  "results": [
+    {
+      "query": "خلوص طلا را با چه معیاری می سنجند؟",
+      "expected": "gold",
+      "hits": [
+        {
+          "source_id": "synthetic_demo",
+          "chunk_id": "gold",
+          "text": "عیار طلا نشان دهنده میزان خلوص آن است.",
+          "is_live": false,
+          "score": 0.8971267871137556
+        },
+        {
+          "source_id": "synthetic_demo",
+          "chunk_id": "time",
+          "text": "زمان ثبت قیمت برای بررسی تازگی داده اهمیت دارد.",
+          "is_live": false,
+          "score": 0.823888384451936
+        }
+      ]
+    },
+    {
+      "query": "نرخ ارز چه نسبتی را نشان می دهد؟",
+      "expected": "fx",
+      "hits": [
+        {
+          "source_id": "synthetic_demo",
+          "chunk_id": "fx",
+          "text": "نرخ ارز نسبت ارزش دو واحد پول را بیان می کند.",
+          "is_live": false,
+          "score": 0.8984494019339224
+        },
+        {
+          "source_id": "synthetic_demo",
+          "chunk_id": "time",
+          "text": "زمان ثبت قیمت برای بررسی تازگی داده اهمیت دارد.",
+          "is_live": false,
+          "score": 0.8420719860156539
+        }
+      ]
+    },
+    {
+      "query": "هزینه ساخت زیورآلات چیست؟",
+      "expected": "fee",
+      "hits": [
+        {
+          "source_id": "synthetic_demo",
+          "chunk_id": "fee",
+          "text": "اجرت ساخت هزینه کار سازنده زیورآلات است.",
+          "is_live": false,
+          "score": 0.9044795811514724
+        },
+        {
+          "source_id": "synthetic_demo",
+          "chunk_id": "gold",
+          "text": "عیار طلا نشان دهنده میزان خلوص آن است.",
+          "is_live": false,
+          "score": 0.8219287711398633
+        }
+      ]
+    },
+    {
+      "query": "برای بررسی تازگی قیمت چه زمانی مهم است؟",
+      "expected": "time",
+      "hits": [
+        {
+          "source_id": "synthetic_demo",
+          "chunk_id": "time",
+          "text": "زمان ثبت قیمت برای بررسی تازگی داده اهمیت دارد.",
+          "is_live": false,
+          "score": 0.923996002916633
+        },
+        {
+          "source_id": "synthetic_demo",
+          "chunk_id": "fx",
+          "text": "نرخ ارز نسبت ارزش دو واحد پول را بیان می کند.",
+          "is_live": false,
+          "score": 0.8405601387232566
+        }
+      ]
+    }
+  ],
+  "top1_correct": 4
+}
