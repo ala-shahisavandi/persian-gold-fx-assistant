@@ -1,0 +1,9 @@
+﻿instrument,currency,unit,source_url,retrieved_at,source_time,html,source,value,value_irr,parse_status,as_of,max_age_minutes
+gold_18k,تومان,گرم,https://demo.invalid/gold,2026-01-01T11:59:00Z,2026-01-01T11:50:00Z,<span class='price'>۱۲٬۳۴۵</span>,synthetic_fixture,12345,123450,ok,2026-01-01T12:00:00Z,30
+gold_18k,ریال,گرم,https://demo.invalid/gold,2026-01-01T11:59:00Z,2026-01-01T11:50:00Z,<span class='price'>١٢٣٬٤٥٠</span>,synthetic_fixture,123450,123450,ok,2026-01-01T12:00:00Z,30
+gold_18k,تومان,گرم,https://demo.invalid/gold,2026-01-01T11:59:00Z,2026-01-01T11:50:00Z,<div></div>,synthetic_fixture,,,missing,2026-01-01T12:00:00Z,30
+gold_18k,تومان,گرم,https://demo.invalid/gold,2026-01-01T11:59:00Z,2026-01-01T11:50:00Z,<b class='price'>100</b><b class='price'>200</b>,synthetic_fixture,,,ambiguous,2026-01-01T12:00:00Z,30
+gold_18k,تومان,گرم,https://demo.invalid/gold,2026-01-01T11:59:00Z,2026-01-01T11:50:00Z,"<b class='price'>10,00</b>",synthetic_fixture,,,invalid,2026-01-01T12:00:00Z,30
+gold_18k,تومان,گرم,https://demo.invalid/gold,2026-01-01T11:59:00Z,2025-12-31T12:00:00Z,<b class='price'>100</b>,synthetic_fixture,100,1000,stale,2026-01-01T12:00:00Z,30
+gold_18k,تومان,گرم,https://demo.invalid/gold,2026-01-01T11:59:00Z,,<b class='price'>100</b>,synthetic_fixture,100,1000,unknown_time,2026-01-01T12:00:00Z,30
+gold_18k,تومان,گرم,https://demo.invalid/gold,2026-01-01T11:59:00Z,2026-01-02T11:00:00Z,<b class='price'>100</b>,synthetic_fixture,100,1000,invalid_time,2026-01-01T12:00:00Z,30

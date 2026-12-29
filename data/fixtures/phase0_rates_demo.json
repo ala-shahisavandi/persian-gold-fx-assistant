@@ -1,0 +1,14 @@
+{
+  "as_of":"2026-01-01T12:00:00Z", "max_age_minutes":30,
+  "defaults":{"instrument":"gold_18k","currency":"تومان","unit":"گرم","source_url":"https://demo.invalid/gold","retrieved_at":"2026-01-01T11:59:00Z","source_time":"2026-01-01T11:50:00Z"},
+  "cases":[
+    {"html":"<span class='price'>۱۲٬۳۴۵</span>"},
+    {"html":"<span class='price'>١٢٣٬٤٥٠</span>","currency":"ریال"},
+    {"html":"<div></div>"},
+    {"html":"<b class='price'>100</b><b class='price'>200</b>"},
+    {"html":"<b class='price'>10,00</b>"},
+    {"html":"<b class='price'>100</b>","source_time":"2025-12-31T12:00:00Z"},
+    {"html":"<b class='price'>100</b>","source_time":""},
+    {"html":"<b class='price'>100</b>","source_time":"2026-01-02T11:00:00Z"}
+  ]
+}
