@@ -1,0 +1,11 @@
+flowchart TD
+  N0["User → FastAPI streaming → Router"]
+  N1["Knowledge: approved documents → chunks → Qdrant → RAG"]
+  N2["Rates: authorized feed → validation → MCP"]
+  N3["Calculations: validated inputs → Decimal tool"]
+  N4["Listings: read-only Divar MCP → listing evidence"]
+  N5["Answer: checked evidence → LLM → cited response"]
+  N0 --> N1 --> N5
+  N0 --> N2 --> N5
+  N0 --> N3 --> N5
+  N0 --> N4 --> N5
