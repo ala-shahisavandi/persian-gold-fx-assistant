@@ -1,0 +1,6 @@
+{"case_id": "demo-1", "query": "عیار طلا چیست", "gold_chunk_ids": ["doc-gold-basics::fixed::0", "doc-gold-basics::struct::1", "doc-ocr-scan::fixed::0", "doc-ocr-scan::struct::0"]}
+{"case_id": "demo-2", "query": "اجرت ساخت چیست", "gold_chunk_ids": ["doc-gold-basics::fixed::1", "doc-gold-basics::struct::2", "doc-ocr-scan::fixed::0", "doc-ocr-scan::struct::0"]}
+{"case_id": "demo-3", "query": "نرخ ارز چه نسبتی است", "gold_chunk_ids": ["doc-fx-notes::fixed::0", "doc-fx-notes::struct::1"]}
+{"case_id": "demo-4", "query": "تازگی قیمت", "gold_chunk_ids": ["doc-gold-basics::fixed::2", "doc-gold-basics::struct::3"]}
+{"case_id": "demo-5", "query": "قیمت آگهی دیوار نرخ رسمی است؟", "gold_chunk_ids": ["doc-fx-notes::fixed::1", "doc-fx-notes::struct::2"]}
+{"case_id": "demo-6", "query": "اگر داده قدیمی‌تر از آستانه بود چه کنیم؟", "gold_chunk_ids": ["doc-fx-notes::fixed::2", "doc-fx-notes::struct::3"]}

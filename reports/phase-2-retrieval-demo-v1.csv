@@ -1,0 +1,13 @@
+﻿method,case_id,query,gold,ranked,hit@1,recall@3,mrr@3
+fixed_size_overlap,demo-1,عیار طلا چیست,doc-gold-basics::fixed::0|doc-ocr-scan::fixed::0,doc-gold-basics::fixed::0|doc-gold-basics::fixed::1|doc-gold-basics::fixed::2,1,0.5,1.0
+fixed_size_overlap,demo-2,اجرت ساخت چیست,doc-gold-basics::fixed::1|doc-ocr-scan::fixed::0,doc-gold-basics::fixed::1|doc-ocr-scan::fixed::0|doc-ocr-scan::fixed::1,1,1.0,1.0
+fixed_size_overlap,demo-3,نرخ ارز چه نسبتی است,doc-fx-notes::fixed::0,doc-gold-basics::fixed::1|doc-gold-basics::fixed::2|doc-fx-notes::fixed::0,0,1.0,0.3333333333333333
+fixed_size_overlap,demo-4,تازگی قیمت,doc-gold-basics::fixed::2,doc-gold-basics::fixed::2|doc-fx-notes::fixed::1|doc-fx-notes::fixed::2,1,1.0,1.0
+fixed_size_overlap,demo-5,قیمت آگهی دیوار نرخ رسمی است؟,doc-fx-notes::fixed::1,doc-fx-notes::fixed::1|doc-gold-basics::fixed::1|doc-gold-basics::fixed::2,1,1.0,1.0
+fixed_size_overlap,demo-6,اگر داده قدیمی‌تر از آستانه بود چه کنیم؟,doc-fx-notes::fixed::2,doc-fx-notes::fixed::2|doc-gold-basics::fixed::0|doc-gold-basics::fixed::1,1,1.0,1.0
+structure_aware,demo-1,عیار طلا چیست,doc-gold-basics::struct::1|doc-ocr-scan::struct::0,doc-gold-basics::struct::1|doc-ocr-scan::struct::0|doc-gold-basics::struct::2,1,1.0,1.0
+structure_aware,demo-2,اجرت ساخت چیست,doc-gold-basics::struct::2|doc-ocr-scan::struct::0,doc-gold-basics::struct::2|doc-ocr-scan::struct::0,1,1.0,1.0
+structure_aware,demo-3,نرخ ارز چه نسبتی است,doc-fx-notes::struct::1,doc-fx-notes::struct::1|doc-gold-basics::struct::3|doc-gold-basics::struct::5,1,1.0,1.0
+structure_aware,demo-4,تازگی قیمت,doc-gold-basics::struct::3,doc-gold-basics::struct::3|doc-fx-notes::struct::2|doc-fx-notes::struct::3,1,1.0,1.0
+structure_aware,demo-5,قیمت آگهی دیوار نرخ رسمی است؟,doc-fx-notes::struct::2,doc-fx-notes::struct::2|doc-gold-basics::struct::5|doc-fx-notes::struct::1,1,1.0,1.0
+structure_aware,demo-6,اگر داده قدیمی‌تر از آستانه بود چه کنیم؟,doc-fx-notes::struct::3,doc-fx-notes::struct::3|doc-gold-basics::struct::1|doc-gold-basics::struct::2,1,1.0,1.0

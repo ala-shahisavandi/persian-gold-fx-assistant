@@ -1,0 +1,49 @@
+﻿group,method,case_id,scope,query,gold,ranked,hit@1,recall@3,mrr@3
+fixed_size_overlap,raw,mix-01,general,عیار طلا چیست,doc-gold-basics::fixed::0|doc-ocr-scan::fixed::0|phase25-demo:p2:prose,doc-gold-basics::fixed::0|doc-gold-basics::fixed::1|doc-gold-basics::fixed::2,1,0.3333333333333333,1.0
+fixed_size_overlap,raw,mix-02,general,اجرت ساخت چیست,doc-gold-basics::fixed::1|doc-ocr-scan::fixed::0|phase25-demo:p2:prose,doc-gold-basics::fixed::1|doc-ocr-scan::fixed::0|phase25-demo:p2:prose,1,1.0,1.0
+fixed_size_overlap,raw,mix-03,general,نرخ ارز چه نسبتی است,doc-fx-notes::fixed::0,doc-gold-basics::fixed::1|doc-gold-basics::fixed::2|doc-fx-notes::fixed::0,0,1.0,0.3333333333333333
+fixed_size_overlap,raw,mix-04,general,چرا زمان ثبت قیمت طلا برای بررسی تازگی مهم است؟,doc-gold-basics::fixed::2,doc-gold-basics::fixed::2|doc-fx-notes::fixed::1|doc-fx-notes::fixed::2,1,1.0,1.0
+fixed_size_overlap,raw,mix-05,general,قیمت آگهی دیوار نرخ رسمی است؟,doc-fx-notes::fixed::1,doc-fx-notes::fixed::1|doc-gold-basics::fixed::1|doc-gold-basics::fixed::2,1,1.0,1.0
+fixed_size_overlap,raw,mix-06,general,اگر داده قدیمی‌تر از آستانه بود چه کنیم؟,doc-fx-notes::fixed::2,doc-fx-notes::fixed::2|doc-gold-basics::fixed::0|doc-gold-basics::fixed::1,1,1.0,1.0
+fixed_size_overlap,raw,mix-07,general,What is the purity of 18 karat gold?,doc-gold-basics::fixed::3|doc-ocr-scan::fixed::1|phase25-demo:p1:table,phase25-demo:p1:heading|phase25-demo:p1:table,0,0.3333333333333333,0.5
+fixed_size_overlap,raw,mix-08,general,What is the purity of 14 karat gold?,doc-gold-basics::fixed::3|phase25-demo:p1:table,phase25-demo:p1:heading|phase25-demo:p1:table,0,0.5,0.5
+fixed_size_overlap,raw,mix-09,pdf-title,Synthetic gold purity - educational only,phase25-demo:p1:heading,phase25-demo:p1:heading,1,1.0,1.0
+fixed_size_overlap,raw,mix-10,general,خلوص طلای ۱۸ عیار چند درصد است؟,doc-gold-basics::fixed::3|doc-ocr-scan::fixed::1|phase25-demo:p1:table,doc-gold-basics::fixed::0|doc-gold-basics::fixed::3|doc-ocr-scan::fixed::1,0,0.6666666666666666,0.5
+fixed_size_overlap,raw,mix-11,pdf-only,طبق جدول PDF خلوص طلای ۱۸ عیار چند درصد است؟,phase25-demo:p1:table,doc-gold-basics::fixed::3|doc-ocr-scan::fixed::1|doc-gold-basics::fixed::0,0,0.0,0
+fixed_size_overlap,raw,mix-12,pdf-only,طبق اطلاعیه آموزشی صفحه دوم PDF اجرت ساخت چیست؟,phase25-demo:p2:prose,doc-ocr-scan::fixed::0|phase25-demo:p2:prose|doc-ocr-scan::fixed::1,0,1.0,0.5
+fixed_size_overlap,normalized,mix-01,general,عیار طلا چیست,doc-gold-basics::fixed::0|doc-ocr-scan::fixed::0|phase25-demo:p2:prose,doc-gold-basics::fixed::0|doc-gold-basics::fixed::1|doc-gold-basics::fixed::2,1,0.3333333333333333,1.0
+fixed_size_overlap,normalized,mix-02,general,اجرت ساخت چیست,doc-gold-basics::fixed::1|doc-ocr-scan::fixed::0|phase25-demo:p2:prose,doc-gold-basics::fixed::1|doc-ocr-scan::fixed::0|phase25-demo:p2:prose,1,1.0,1.0
+fixed_size_overlap,normalized,mix-03,general,نرخ ارز چه نسبتی است,doc-fx-notes::fixed::0,doc-gold-basics::fixed::1|doc-gold-basics::fixed::2|doc-fx-notes::fixed::0,0,1.0,0.3333333333333333
+fixed_size_overlap,normalized,mix-04,general,چرا زمان ثبت قیمت طلا برای بررسی تازگی مهم است؟,doc-gold-basics::fixed::2,doc-gold-basics::fixed::2|doc-fx-notes::fixed::1|doc-fx-notes::fixed::2,1,1.0,1.0
+fixed_size_overlap,normalized,mix-05,general,قیمت آگهی دیوار نرخ رسمی است؟,doc-fx-notes::fixed::1,doc-fx-notes::fixed::1|doc-gold-basics::fixed::1|doc-gold-basics::fixed::2,1,1.0,1.0
+fixed_size_overlap,normalized,mix-06,general,اگر داده قدیمی‌تر از آستانه بود چه کنیم؟,doc-fx-notes::fixed::2,doc-fx-notes::fixed::2|doc-gold-basics::fixed::0|doc-gold-basics::fixed::1,1,1.0,1.0
+fixed_size_overlap,normalized,mix-07,general,What is the purity of 18 karat gold?,doc-gold-basics::fixed::3|doc-ocr-scan::fixed::1|phase25-demo:p1:table,phase25-demo:p1:table|phase25-demo:p1:heading|doc-gold-basics::fixed::0,1,0.3333333333333333,1.0
+fixed_size_overlap,normalized,mix-08,general,What is the purity of 14 karat gold?,doc-gold-basics::fixed::3|phase25-demo:p1:table,phase25-demo:p1:table|phase25-demo:p1:heading|doc-gold-basics::fixed::3,1,1.0,1.0
+fixed_size_overlap,normalized,mix-09,pdf-title,Synthetic gold purity - educational only,phase25-demo:p1:heading,phase25-demo:p1:heading|doc-ocr-scan::fixed::0|phase25-demo:p1:table,1,1.0,1.0
+fixed_size_overlap,normalized,mix-10,general,خلوص طلای ۱۸ عیار چند درصد است؟,doc-gold-basics::fixed::3|doc-ocr-scan::fixed::1|phase25-demo:p1:table,doc-gold-basics::fixed::0|doc-gold-basics::fixed::3|doc-ocr-scan::fixed::1,0,0.6666666666666666,0.5
+fixed_size_overlap,normalized,mix-11,pdf-only,طبق جدول PDF خلوص طلای ۱۸ عیار چند درصد است؟,phase25-demo:p1:table,doc-gold-basics::fixed::3|doc-ocr-scan::fixed::1|doc-gold-basics::fixed::0,0,0.0,0
+fixed_size_overlap,normalized,mix-12,pdf-only,طبق اطلاعیه آموزشی صفحه دوم PDF اجرت ساخت چیست؟,phase25-demo:p2:prose,doc-ocr-scan::fixed::0|phase25-demo:p2:prose|doc-ocr-scan::fixed::1,0,1.0,0.5
+structure_aware,raw,mix-01,general,عیار طلا چیست,doc-gold-basics::struct::1|doc-ocr-scan::struct::0|phase25-demo:p2:prose,doc-gold-basics::struct::1|doc-ocr-scan::struct::0|phase25-demo:p2:prose,1,1.0,1.0
+structure_aware,raw,mix-02,general,اجرت ساخت چیست,doc-gold-basics::struct::2|doc-ocr-scan::struct::0|phase25-demo:p2:prose,doc-gold-basics::struct::2|doc-ocr-scan::struct::0|phase25-demo:p2:prose,1,1.0,1.0
+structure_aware,raw,mix-03,general,نرخ ارز چه نسبتی است,doc-fx-notes::struct::1,doc-fx-notes::struct::1|doc-gold-basics::struct::3|doc-gold-basics::struct::5,1,1.0,1.0
+structure_aware,raw,mix-04,general,چرا زمان ثبت قیمت طلا برای بررسی تازگی مهم است؟,doc-gold-basics::struct::3,doc-gold-basics::struct::3|doc-gold-basics::struct::1|doc-fx-notes::struct::2,1,1.0,1.0
+structure_aware,raw,mix-05,general,قیمت آگهی دیوار نرخ رسمی است؟,doc-fx-notes::struct::2,doc-fx-notes::struct::2|doc-gold-basics::struct::5|doc-fx-notes::struct::1,1,1.0,1.0
+structure_aware,raw,mix-06,general,اگر داده قدیمی‌تر از آستانه بود چه کنیم؟,doc-fx-notes::struct::3,doc-fx-notes::struct::3|doc-gold-basics::struct::1|doc-gold-basics::struct::2,1,1.0,1.0
+structure_aware,raw,mix-07,general,What is the purity of 18 karat gold?,doc-gold-basics::struct::4|doc-ocr-scan::struct::1|phase25-demo:p1:table,phase25-demo:p1:heading|phase25-demo:p1:table,0,0.3333333333333333,0.5
+structure_aware,raw,mix-08,general,What is the purity of 14 karat gold?,doc-gold-basics::struct::4|phase25-demo:p1:table,phase25-demo:p1:heading|phase25-demo:p1:table,0,0.5,0.5
+structure_aware,raw,mix-09,pdf-title,Synthetic gold purity - educational only,phase25-demo:p1:heading,phase25-demo:p1:heading,1,1.0,1.0
+structure_aware,raw,mix-10,general,خلوص طلای ۱۸ عیار چند درصد است؟,doc-gold-basics::struct::4|doc-ocr-scan::struct::1|phase25-demo:p1:table,doc-gold-basics::struct::1|doc-ocr-scan::struct::1|doc-gold-basics::struct::4,0,0.6666666666666666,0.5
+structure_aware,raw,mix-11,pdf-only,طبق جدول PDF خلوص طلای ۱۸ عیار چند درصد است؟,phase25-demo:p1:table,doc-ocr-scan::struct::1|doc-gold-basics::struct::1|doc-gold-basics::struct::4,0,0.0,0
+structure_aware,raw,mix-12,pdf-only,طبق اطلاعیه آموزشی صفحه دوم PDF اجرت ساخت چیست؟,phase25-demo:p2:prose,doc-ocr-scan::struct::0|phase25-demo:p2:prose|doc-gold-basics::struct::2,0,1.0,0.5
+structure_aware,normalized,mix-01,general,عیار طلا چیست,doc-gold-basics::struct::1|doc-ocr-scan::struct::0|phase25-demo:p2:prose,doc-gold-basics::struct::1|doc-ocr-scan::struct::0|phase25-demo:p2:prose,1,1.0,1.0
+structure_aware,normalized,mix-02,general,اجرت ساخت چیست,doc-gold-basics::struct::2|doc-ocr-scan::struct::0|phase25-demo:p2:prose,doc-gold-basics::struct::2|doc-ocr-scan::struct::0|phase25-demo:p2:prose,1,1.0,1.0
+structure_aware,normalized,mix-03,general,نرخ ارز چه نسبتی است,doc-fx-notes::struct::1,doc-fx-notes::struct::1|doc-gold-basics::struct::3|doc-gold-basics::struct::5,1,1.0,1.0
+structure_aware,normalized,mix-04,general,چرا زمان ثبت قیمت طلا برای بررسی تازگی مهم است؟,doc-gold-basics::struct::3,doc-gold-basics::struct::3|doc-gold-basics::struct::1|doc-fx-notes::struct::2,1,1.0,1.0
+structure_aware,normalized,mix-05,general,قیمت آگهی دیوار نرخ رسمی است؟,doc-fx-notes::struct::2,doc-fx-notes::struct::2|doc-gold-basics::struct::5|doc-fx-notes::struct::1,1,1.0,1.0
+structure_aware,normalized,mix-06,general,اگر داده قدیمی‌تر از آستانه بود چه کنیم؟,doc-fx-notes::struct::3,doc-fx-notes::struct::3|doc-gold-basics::struct::1|doc-gold-basics::struct::2,1,1.0,1.0
+structure_aware,normalized,mix-07,general,What is the purity of 18 karat gold?,doc-gold-basics::struct::4|doc-ocr-scan::struct::1|phase25-demo:p1:table,phase25-demo:p1:table|phase25-demo:p1:heading|doc-gold-basics::struct::1,1,0.3333333333333333,1.0
+structure_aware,normalized,mix-08,general,What is the purity of 14 karat gold?,doc-gold-basics::struct::4|phase25-demo:p1:table,phase25-demo:p1:table|phase25-demo:p1:heading|doc-gold-basics::struct::4,1,1.0,1.0
+structure_aware,normalized,mix-09,pdf-title,Synthetic gold purity - educational only,phase25-demo:p1:heading,phase25-demo:p1:heading|doc-ocr-scan::struct::0|phase25-demo:p1:table,1,1.0,1.0
+structure_aware,normalized,mix-10,general,خلوص طلای ۱۸ عیار چند درصد است؟,doc-gold-basics::struct::4|doc-ocr-scan::struct::1|phase25-demo:p1:table,doc-gold-basics::struct::1|doc-ocr-scan::struct::1|doc-gold-basics::struct::4,0,0.6666666666666666,0.5
+structure_aware,normalized,mix-11,pdf-only,طبق جدول PDF خلوص طلای ۱۸ عیار چند درصد است؟,phase25-demo:p1:table,doc-ocr-scan::struct::1|doc-gold-basics::struct::1|doc-gold-basics::struct::4,0,0.0,0
+structure_aware,normalized,mix-12,pdf-only,طبق اطلاعیه آموزشی صفحه دوم PDF اجرت ساخت چیست؟,phase25-demo:p2:prose,doc-ocr-scan::struct::0|phase25-demo:p2:prose|doc-gold-basics::struct::2,0,1.0,0.5

@@ -1,0 +1,12 @@
+{"case_id": "mix-01", "query": "عیار طلا چیست", "gold_chunk_ids": ["doc-gold-basics::fixed::0", "doc-gold-basics::struct::1", "doc-ocr-scan::fixed::0", "doc-ocr-scan::struct::0", "phase25-demo:p2:prose"], "scope": "general"}
+{"case_id": "mix-02", "query": "اجرت ساخت چیست", "gold_chunk_ids": ["doc-gold-basics::fixed::1", "doc-gold-basics::struct::2", "doc-ocr-scan::fixed::0", "doc-ocr-scan::struct::0", "phase25-demo:p2:prose"], "scope": "general"}
+{"case_id": "mix-03", "query": "نرخ ارز چه نسبتی است", "gold_chunk_ids": ["doc-fx-notes::fixed::0", "doc-fx-notes::struct::1"], "scope": "general"}
+{"case_id": "mix-04", "query": "چرا زمان ثبت قیمت طلا برای بررسی تازگی مهم است؟", "gold_chunk_ids": ["doc-gold-basics::fixed::2", "doc-gold-basics::struct::3"], "scope": "general"}
+{"case_id": "mix-05", "query": "قیمت آگهی دیوار نرخ رسمی است؟", "gold_chunk_ids": ["doc-fx-notes::fixed::1", "doc-fx-notes::struct::2"], "scope": "general"}
+{"case_id": "mix-06", "query": "اگر داده قدیمی‌تر از آستانه بود چه کنیم؟", "gold_chunk_ids": ["doc-fx-notes::fixed::2", "doc-fx-notes::struct::3"], "scope": "general"}
+{"query": "What is the purity of 18 karat gold?", "scope": "general", "gold_chunk_ids": ["phase25-demo:p1:table", "doc-gold-basics::fixed::3", "doc-gold-basics::struct::4", "doc-ocr-scan::fixed::1", "doc-ocr-scan::struct::1"], "case_id": "mix-07"}
+{"query": "What is the purity of 14 karat gold?", "scope": "general", "gold_chunk_ids": ["phase25-demo:p1:table", "doc-gold-basics::fixed::3", "doc-gold-basics::struct::4"], "case_id": "mix-08"}
+{"query": "Synthetic gold purity - educational only", "scope": "pdf-title", "gold_chunk_ids": ["phase25-demo:p1:heading"], "case_id": "mix-09"}
+{"query": "خلوص طلای ۱۸ عیار چند درصد است؟", "scope": "general", "gold_chunk_ids": ["phase25-demo:p1:table", "doc-gold-basics::fixed::3", "doc-gold-basics::struct::4", "doc-ocr-scan::fixed::1", "doc-ocr-scan::struct::1"], "case_id": "mix-10"}
+{"query": "طبق جدول PDF خلوص طلای ۱۸ عیار چند درصد است؟", "scope": "pdf-only", "gold_chunk_ids": ["phase25-demo:p1:table"], "case_id": "mix-11"}
+{"query": "طبق اطلاعیه آموزشی صفحه دوم PDF اجرت ساخت چیست؟", "scope": "pdf-only", "gold_chunk_ids": ["phase25-demo:p2:prose"], "case_id": "mix-12"}

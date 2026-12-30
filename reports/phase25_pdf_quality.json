@@ -1,0 +1,12 @@
+{
+  "source": "phase25_demo.pdf",
+  "scope": "synthetic_demo",
+  "ocr_page": 2,
+  "table_page": 1,
+  "normalization": "collapse whitespace",
+  "cer": 0.0,
+  "wer": 0.0,
+  "cell_accuracy": 1.0,
+  "correct_cells": 6,
+  "total_cells": 6
+}

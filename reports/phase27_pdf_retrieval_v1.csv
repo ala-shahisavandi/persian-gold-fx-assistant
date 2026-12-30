@@ -1,0 +1,13 @@
+﻿method,case_id,query,gold,page,ranked,first_page,page_hit1,hit@1,recall@3,mrr@3
+raw,pdf-1,عیار طلا نشان دهنده چیست؟,phase25-demo:p2:prose,2,phase25-demo:p2:prose,2,1,1,1.0,1.0
+raw,pdf-2,اجرت ساخت چیست؟,phase25-demo:p2:prose,2,phase25-demo:p2:prose,2,1,1,1.0,1.0
+raw,pdf-3,What is the purity of 18 karat gold?,phase25-demo:p1:table,1,phase25-demo:p1:heading|phase25-demo:p1:table,1,1,0,1.0,0.5
+raw,pdf-4,What is the purity of 14 karat gold?,phase25-demo:p1:table,1,phase25-demo:p1:heading|phase25-demo:p1:table,1,1,0,1.0,0.5
+raw,pdf-5,Synthetic gold purity - educational only,phase25-demo:p1:heading,1,phase25-demo:p1:heading,1,1,1,1.0,1.0
+raw,pdf-6,خلوص طلای ۱۸ عیار چند درصد است؟,phase25-demo:p1:table,1,phase25-demo:p2:prose,2,0,0,0.0,0
+normalized,pdf-1,عیار طلا نشان دهنده چیست؟,phase25-demo:p2:prose,2,phase25-demo:p2:prose,2,1,1,1.0,1.0
+normalized,pdf-2,اجرت ساخت چیست؟,phase25-demo:p2:prose,2,phase25-demo:p2:prose,2,1,1,1.0,1.0
+normalized,pdf-3,What is the purity of 18 karat gold?,phase25-demo:p1:table,1,phase25-demo:p1:table|phase25-demo:p1:heading,1,1,1,1.0,1.0
+normalized,pdf-4,What is the purity of 14 karat gold?,phase25-demo:p1:table,1,phase25-demo:p1:table|phase25-demo:p1:heading,1,1,1,1.0,1.0
+normalized,pdf-5,Synthetic gold purity - educational only,phase25-demo:p1:heading,1,phase25-demo:p1:heading|phase25-demo:p1:table,1,1,1,1.0,1.0
+normalized,pdf-6,خلوص طلای ۱۸ عیار چند درصد است؟,phase25-demo:p1:table,1,phase25-demo:p2:prose|phase25-demo:p1:table,2,0,0,1.0,0.5

@@ -1,0 +1,6 @@
+{"case_id":"pdf-1","query":"عیار طلا نشان دهنده چیست؟","gold":"phase25-demo:p2:prose","page":2}
+{"case_id":"pdf-2","query":"اجرت ساخت چیست؟","gold":"phase25-demo:p2:prose","page":2}
+{"case_id":"pdf-3","query":"What is the purity of 18 karat gold?","gold":"phase25-demo:p1:table","page":1}
+{"case_id":"pdf-4","query":"What is the purity of 14 karat gold?","gold":"phase25-demo:p1:table","page":1}
+{"case_id":"pdf-5","query":"Synthetic gold purity - educational only","gold":"phase25-demo:p1:heading","page":1}
+{"case_id":"pdf-6","query":"خلوص طلای ۱۸ عیار چند درصد است؟","gold":"phase25-demo:p1:table","page":1}

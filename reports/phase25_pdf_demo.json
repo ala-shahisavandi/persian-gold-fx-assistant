@@ -1,0 +1,35 @@
+[
+  {
+    "source": "phase25_demo.pdf",
+    "page": 1,
+    "method": "native",
+    "text": "Synthetic gold purity - educational only\nKarat\nPurity\n18\n75%\n14\n58.3%",
+    "tables": [
+      [
+        [
+          "Karat",
+          "Purity"
+        ],
+        [
+          "18",
+          "75%"
+        ],
+        [
+          "14",
+          "58.3%"
+        ]
+      ]
+    ],
+    "permission_status": "synthetic_demo",
+    "is_live": false
+  },
+  {
+    "source": "phase25_demo.pdf",
+    "page": 2,
+    "method": "ocr_fas",
+    "text": "اطلاعیه آموزشی\r\nعیار طلا نشان دهنده میزان خلوص طلا است\r\nاجرت ساخت هزینه کار سازنده است",
+    "tables": [],
+    "permission_status": "synthetic_demo",
+    "is_live": false
+  }
+]
