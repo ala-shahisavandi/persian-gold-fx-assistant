@@ -15,8 +15,8 @@
 
 Filled automatically in `reports/phase-2-chunk-stats.json` after each run. Typical educational run:
 
-- Fixed-size produces more, more uniform chunks.
-- Structure-aware produces fewer chunks aligned to headings/tables; long sections may split via fallback.
+- Fixed-size produced 10 chunks in this run.
+- Structure-aware produced 12 chunks aligned to headings/tables; long sections may split via fallback.
 
 ## Boundary behaviour
 
